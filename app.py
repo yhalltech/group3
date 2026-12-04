@@ -107,6 +107,17 @@ hr { border-color: rgba(255,255,255,0.12) !important; }
 
 /* Caption */
 .stCaption { color: #78909c !important; }
+
+/* Success / error / warning box text */
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] div {
+    color: #ffffff !important;
+}
+
+/* General body text inside the app */
+[data-testid="stMarkdownContainer"] p {
+    color: #cfd8dc !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
